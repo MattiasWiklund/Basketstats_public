@@ -31,7 +31,7 @@ We appreciate all feedback. Please send a description of the issue or your sugge
 ## Contact
 
 **Mattias Wiklund**
-wiklund.mattias@gmail.com
+basketballstats.support@gmail.com
 
 We aim to respond within 48 hours.
 
