@@ -31,7 +31,7 @@ We appreciate all feedback. Please send a description of the issue or your sugge
 ## Contact
 
 **Mattias Wiklund**
-[your-email@example.com]
+wiklund.mattias@gmail.com
 
 We aim to respond within 48 hours.
 
