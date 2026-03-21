@@ -61,7 +61,7 @@ We may update this Privacy Policy from time to time to reflect changes in the Ap
 If you have any questions, concerns, or requests regarding this Privacy Policy or the handling of your data, please contact:
 
 **Mattias Wiklund**
-wiklund.mattias@gmail.com
+basketballstats.support@gmail.com
 Sweden
 
 You also have the right to lodge a complaint with the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY) if you believe your data protection rights have been violated.
