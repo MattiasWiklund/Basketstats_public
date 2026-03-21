@@ -57,7 +57,7 @@ This Agreement is governed by and construed in accordance with the laws of Swede
 If you have any questions or concerns regarding this Agreement, please contact:
 
 **Mattias Wiklund**
-wiklund.mattias@gmail.com
+basketballstats.support@gmail.com
 
 ---
 
