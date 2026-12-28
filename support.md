@@ -1,32 +1,52 @@
-# Support — BasketballStats
+# Support: BasketballStats
 
-Need help with BasketballStats? You will find answers to the most common questions below. If your issue is not covered here, feel free to reach out directly.
+Here are answers to the most common questions. The app also has its own help: tap **Help** in the list of matches or during a match. If you don't find the answer, write to the address below.
 
-## Frequently Asked Questions
+## Your data
 
 ### Where is my data stored?
 
-All game statistics are stored locally on your device using Apple's SwiftData framework. Nothing is sent to external servers. Your data stays on your device and goes with your device backups.
+On your iPhone or iPad. The app has no account and no server, and it doesn't send what you record to the developer. Read more in the [Privacy Policy](privacy).
+
+### How do I make a backup?
+
+Open **Settings**, tap **Backup & Recovery** and then **Export All Data**. When the file is ready, tap **Share** and choose where to save it. The file is not encrypted, so keep it in a safe place.
+
+The file contains your matches, teams, players and seasons. It does not contain measurements, goals, athletic tests, a team's win and loss history, logos or your club's name.
+
+### How do I move to a new device?
+
+Update the app on both devices first, because an older version can't always open a backup from a newer one. Make a backup on the old device, and import the file in **Backup & Recovery** on the new one.
+
+If you move with Apple's own device backup instead, photos and notes in player profiles can't be opened on the new device. Save the ones you need before you give the old device away.
 
 ### What happens to my data if I delete the app?
 
-When you delete BasketballStats, all locally stored data is permanently removed. If you have an iCloud backup of your device, you may be able to restore the data by reinstalling the app from that backup.
+Everything the app has stored on the device is deleted. Make a backup first if you want to keep it. Files that you have saved or shared are not deleted.
 
-### How do I manage or cancel my subscription?
+## Using the app
 
-You can manage or cancel your subscription at any time through your Apple ID account settings. Open the Settings app on your iPhone, tap your name at the top, then tap Subscriptions. From there you can change or cancel your BasketballStats subscription. Remember that cancellations must be made at least 24 hours before the end of the current billing period.
+### I recorded something wrong. How do I correct it?
 
-### I subscribed but Premium features are not showing up
+Open the **Timeline** in the match, swipe left on the event and delete it. Then record it again. The score and the statistics are recalculated.
 
-Try the following steps: restart the app, make sure you are signed in with the same Apple ID you used to purchase the subscription, and check that your subscription is active in your Apple ID settings. If the issue persists, contact us using the details below.
+### I left a match that isn't finished. How do I get back?
 
-### Can I get a refund?
+Tap the match in the list of matches. The clock is stopped when you leave, and you can continue where you were.
 
-All purchases are processed by Apple. To request a refund, visit [reportaproblem.apple.com](https://reportaproblem.apple.com) and follow Apple's instructions.
+### Which devices does the app work on?
 
-### I found a bug or have a feature request
+iPhone and iPad with iOS or iPadOS 18.3.1 or later. It works without an internet connection.
 
-We appreciate all feedback. Please send a description of the issue or your suggestion to the email address below. Include your device model and iOS version if reporting a bug, as this helps us investigate faster.
+### What does it cost?
+
+Nothing. The app is free and has no in-app purchases.
+
+## Bugs and suggestions
+
+Send an email with a description of what happened. Please include your device, your iOS version and the version of the app, which you find under **About** in Settings. Don't send backup files or information about players.
+
+If you test the app with TestFlight, you can also send feedback from the TestFlight app.
 
 ## Contact
 
