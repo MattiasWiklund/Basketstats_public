@@ -1,71 +1,61 @@
-# Privacy Policy — BasketballStats
+Privacy Policy: BasketballStats
 
-**Last updated: March 21, 2026**
+Last updated: 2026-12-29
 
-This Privacy Policy describes how Mattias Wiklund ("Developer", "we", "us") handles information in connection with the **BasketballStats** mobile application ("App"). We are committed to protecting your privacy and being transparent about our data practices.
+In short
+BasketballStats has no account and no server. What you record stays on your device until you share it yourself, and the app doesn't send it to the developer. The app has no ads and no tracking, and it doesn't collect usage statistics. What Apple can share with the developer is described under "Reports from Apple".
 
-## 1. Our Role and Your Data
+What the app stores
+The app stores only what you enter:
 
-The App is designed so that the Developer does not collect, receive, or process your game data. All game statistics and user content are stored exclusively on your device and never transmitted to any server controlled by the Developer. Because we do not determine the purposes or means of processing this data, we do not act as a data controller for it under the EU General Data Protection Regulation (GDPR). You remain in full control of your own data at all times.
+Matches: teams, player names and jersey numbers, events, results, dates and playing time
+Teams and seasons: names, colours, logos, win and loss history, notes, and player lists with name, number, position and notes
+Player profiles: name, birth date, jersey number, photo and notes
+Player development: height, weight, wingspan, vertical jump, results of athletic tests, goals and notes
+Settings in the app, with your club's name and logo if you add them
+To record a match you need team names, player names and jersey numbers. You choose the names yourself. Player profiles, development data, notes, photos and logos are optional.
 
-The only personal data the Developer may receive is limited subscription-related information provided by Apple through App Store Connect, such as subscription status, purchase date, and cancellation events. For this limited data, the Developer acts as data controller. Apple independently acts as data controller for its own processing of payment and transaction data in accordance with Apple's own privacy policy.
+Where it is stored
+On your iPhone or iPad, protected by the device's passcode if you use one. Photos and notes in player profiles are also encrypted, with a key that never leaves the device.
 
-## 2. What Data Exists and Where It Lives
+If you back up your device with iCloud or a computer, Apple's backup also contains the app's data. Apple's privacy policy applies to that backup. If you move to a new device that way, the rest of the data comes along, but photos and notes in player profiles can't be opened there, because the key stays on the old device. A backup file from the app contains them, but importing it adds only players who aren't already in the app. Save the photos and notes you need before you give the old device away.
 
-**Game statistics and user content:** The App allows you to record basketball game statistics such as scores, player performance data, and game notes. All of this data is stored locally on your device using Apple's SwiftData framework. The Developer has no access to this data and never receives it.
+Files you create
+You can create backup files and reports. The app creates them only when you ask for it, and you choose where they go.
 
-**Subscription data:** If you subscribe to Premium features, the transaction is handled by Apple through the App Store. The Developer does not receive, process, or store any payment information such as credit card numbers or billing addresses. Apple shares limited transaction metadata with the Developer, including subscription status and purchase dates, solely for the purpose of granting access to Premium features.
+A backup file contains matches, teams, seasons and player profiles, with names, birth dates, photos and notes. It is not encrypted: anyone who has the file can read it. Measurements, athletic tests, goals, team win and loss history, logos and the club's name are not included.
+Reports (PDF, CSV and JSON) contain names, statistics and match events.
+Database files: if the app can't open its database, it offers to export the files so that you can keep them. They contain most of what the app stores, including names, birth dates and measurements. They are not encrypted, except photos and notes in player profiles.
+A photo can contain information from the camera, such as the date and sometimes the place. The app may keep this in some photos, for example small ones or ones added in an earlier version, and it is then also in backup files.
 
-**Device and usage data:** The App does not include any third-party analytics, tracking, or advertising SDKs. We do not collect device identifiers, IP addresses, location data, or usage analytics. Apple may independently collect certain data in accordance with their own privacy policy when you use the App Store.
+When you have saved or sent a file, it is outside the app. The rules of the service you chose apply, and you have to delete the file there yourself.
 
-## 3. How Subscription Data Is Used
+Permissions
+Photos: you choose one picture at a time. The app can't see the rest of your library.
+Face ID, Touch ID or passcode: used to confirm that it's you before a backup is made. You can turn this off in Settings. Apple handles the check, and the app only learns whether it succeeded.
+Players and children
+The app is made for coaches, team staff and parents. It is not directed at children, but it is often used to record matches where children play.
 
-The limited subscription metadata received from Apple is used solely to determine whether you have an active Premium subscription and to grant access to the corresponding features. This data is not used for profiling, marketing, or any other purpose.
+You decide what is stored about a player, so you or your club are responsible for having the right to store it. We recommend that you:
 
-## 4. Legal Basis for Processing (GDPR)
+ask a parent or guardian before you add a photo, a birth date or measurements of a child
+store only what you need, and delete it when the player leaves the team
+keep backup files in a safe place
+A player or parent who wants to see, correct or delete information should ask the coach or club that recorded it. The developer doesn't have the information.
 
-For the limited subscription data that the Developer receives from Apple, the legal basis for processing is:
+How to delete
+A player: delete the profile under Players. The photo, birth date, profile notes, measurements, tests and goals are deleted. The name, number and statistics stay in matches, and the name, number, position and notes stay in team lists, until you delete those too.
+A match, team or season: delete it in the app.
+Everything on the device: delete the app.
+Files and Apple's backups: delete them where they are saved.
+Your rights
+The developer doesn't receive personal data from the app and therefore can't look up, correct or delete it. If you write to the support address, your address and message are used only to answer you, and you can ask to have them deleted. You can complain to the Swedish Authority for Privacy Protection (IMY).
 
-**Contract performance (Article 6(1)(b)):** Processing subscription status is necessary to fulfill our contractual obligation to provide you with access to the Premium features you have purchased.
+Reports from Apple
+If you have chosen in iOS Settings to share analytics with app developers, Apple can give the developer crash reports and summed-up figures about how the app is used. If you test the app with TestFlight, Apple also gives the developer information about your tests, such as your device, installs, crashes and the feedback you send. If you were invited by email, the developer also sees your name and email address. None of this contains what you record in the app, unless you include it in your feedback. The developer uses it only to improve the app.
 
-No other personal data is processed by the Developer, and therefore no additional legal basis is required.
+Changes
+When the app changes what it stores or shares, this page is updated with a new date before the new version is released.
 
-## 5. Data Sharing and Third Parties
-
-We do not sell, rent, trade, or otherwise share your personal data with third parties. The only third party involved in your use of the App is Apple, which processes App Store transactions and may collect data according to its own privacy policy. The Developer does not integrate any third-party advertising networks, analytics tools, or social media SDKs into the App.
-
-## 6. Data Retention
-
-All game data is stored locally on your device and exists for as long as you keep the App installed. When you delete the App, all locally stored data is removed with it. Subscription metadata received from Apple is retained only for as long as necessary to verify your subscription status and is not stored beyond what Apple provides through App Store Connect.
-
-## 7. Your Rights Under GDPR
-
-As a user within the European Economic Area (EEA), you have rights under the GDPR in relation to any personal data that is being processed. These include the right of access, rectification, erasure, restriction of processing, data portability, and the right to object.
-
-Since game data is stored exclusively on your device, you exercise control over it directly by managing or deleting data within the App, or by uninstalling it. The Developer has no ability to access, modify, or delete this data on your behalf.
-
-For subscription-related data, you may contact the Developer to exercise your rights. For data held by Apple in relation to your App Store transactions, please refer to Apple's privacy policy or contact Apple directly.
-
-## 8. Children's Privacy
-
-The App is not directed at children under the age of 16. We do not knowingly collect personal data from children under 16 without verifiable parental consent. If the App is used by a minor, a parent or legal guardian is responsible for supervising the minor's use and for accepting this Privacy Policy and the End User License Agreement on their behalf.
-
-If you believe that a child under 16 has provided personal data to us without appropriate consent, please contact us immediately so we can take appropriate steps.
-
-## 9. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time to reflect changes in the App, legal requirements, or our data practices. When we make changes, we will update the "Last updated" date at the top of this document. For material changes, we will make reasonable efforts to notify you through the App or the App Store listing. Your continued use of the App after changes are published constitutes acceptance of the updated policy.
-
-## 10. Contact
-
-If you have any questions, concerns, or requests regarding this Privacy Policy or the handling of your data, please contact:
-
-**Mattias Wiklund**
-basketballstats.support@gmail.com
-Sweden
-
-You also have the right to lodge a complaint with the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY) if you believe your data protection rights have been violated.
-
----
-
-*By using BasketballStats, you acknowledge that you have read and understood this Privacy Policy.*
+Contact
+Mattias Wiklund, Sweden: basketballstats.support@gmail.com
