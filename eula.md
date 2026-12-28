@@ -1,22 +1,20 @@
 # End User License Agreement (EULA) — BasketballStats
 
-**Last updated: March 21, 2026**
+**Last updated: December 29, 2026**
 
 This End User License Agreement ("Agreement") is a legally binding contract between you ("User") and Mattias Wiklund ("Developer") governing your use of **BasketballStats** ("App"). By downloading, installing, or using the App, you agree to be bound by the terms of this Agreement. If you do not agree, do not use the App.
 
 ## 1. License Grant
 
-The Developer grants you a limited, non-exclusive, non-transferable, revocable license to use the App on Apple-branded devices that you own or control, solely for your personal, non-commercial purposes and subject to the Apple Media Services Terms and Conditions. This license does not grant you any ownership rights in the App.
+The Developer grants you a limited, non-exclusive, non-transferable, revocable license to use the App on Apple-branded devices that you own or control, for your personal use and for use in your team, club or school, and subject to the Apple Media Services Terms and Conditions. This license does not grant you any ownership rights in the App.
 
 ## 2. Intellectual Property
 
 The App, including but not limited to its source code, design, graphics, logos, user interface, and all related documentation, is the exclusive property of the Developer and is protected by applicable copyright, trademark, and other intellectual property laws. All rights not expressly granted in this Agreement are reserved by the Developer.
 
-## 3. Subscriptions
+## 3. Price
 
-The App offers auto-renewable subscriptions (weekly, monthly, and yearly) for access to Premium features. Payment is charged to your Apple ID account at confirmation of purchase. Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing period. You can manage and cancel subscriptions in your Apple ID account settings.
-
-All payments are processed exclusively by Apple through the App Store. The Developer does not have access to your payment information, including credit card details. No refunds are provided for unused portions of a subscription period, except where required by applicable law. Subscription prices may change, and you will be notified in advance of any price increase in accordance with App Store policies.
+The App is free of charge. It has no in-app purchases, subscriptions or advertising. If paid features are added in a later version, this Agreement will be updated first, and nothing will be charged without your purchase through the App Store.
 
 ## 4. Restrictions
 
@@ -24,9 +22,9 @@ You may not: (a) copy, modify, distribute, sell, or lease any part of the App; (
 
 ## 5. Data & Privacy
 
-The App stores game statistics locally on your device using SwiftData. No personal data is collected, transmitted to external servers, or shared with third parties without your explicit consent. For complete details on how the App handles data, please refer to our [Privacy Policy](privacy).
+What you record in the App is stored on your device. The App has no account and no server, and it doesn't send what you record to the Developer. Backup files and reports are created only when you ask for them, and you choose where they go. You are responsible for having the right to store information about the players you add. For complete details, please refer to our [Privacy Policy](privacy).
 
-If the App is used by or on behalf of individuals under the age of 16, a parent or legal guardian must review and accept this Agreement and the Privacy Policy. The Developer does not knowingly collect personal data from children under 16 without verifiable parental consent, in accordance with the EU General Data Protection Regulation (GDPR) and applicable Swedish data protection legislation.
+If the App is used by or on behalf of individuals under the age of 16, a parent or legal guardian must review and accept this Agreement and the Privacy Policy. The App does not send personal data about children, or anyone else, to the Developer.
 
 ## 6. Disclaimer of Warranties
 
