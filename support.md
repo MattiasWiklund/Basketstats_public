@@ -28,7 +28,7 @@ Everything the app has stored on the device is deleted. Make a backup first if y
 
 ### I recorded something wrong. How do I correct it?
 
-Open the **Timeline** in the match, swipe left on the event and delete it. Then record it again. The score and the statistics are recalculated.
+Open the **Timeline** in the match and tap the bin beside the event. Then record it again. The score and the statistics are recalculated. This works until you end the match; after that, its events can't be changed.
 
 ### I left a match that isn't finished. How do I get back?
 
